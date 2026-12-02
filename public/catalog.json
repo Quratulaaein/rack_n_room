@@ -1,0 +1,464 @@
+{
+  "mode": "demo",
+  "products": [
+    {
+      "id": "sony-black",
+      "title": "Sony WH-CH520",
+      "variant": "Black · Wireless headphones",
+      "category": "Headphones",
+      "aliases": [
+        "sony",
+        "wh-ch520",
+        "black"
+      ]
+    },
+    {
+      "id": "logitech-m185",
+      "title": "Logitech M185",
+      "variant": "Grey / black · Wireless mouse",
+      "category": "Mouse",
+      "aliases": [
+        "logitech",
+        "m185"
+      ]
+    },
+    {
+      "id": "usb-c-cable",
+      "title": "Braided USB-C cable",
+      "variant": "Black · 1 metre · 60 W · CS-C60",
+      "category": "USB cable",
+      "aliases": [
+        "cs-c60",
+        "1m"
+      ]
+    },
+    {
+      "id": "sony-blue",
+      "title": "Sony WH-CH520",
+      "variant": "Blue · Wireless headphones",
+      "category": "Headphones",
+      "aliases": [
+        "sony",
+        "wh-ch520",
+        "blue"
+      ]
+    },
+    {
+      "id": "sandisk-128",
+      "title": "SanDisk Ultra Flair",
+      "variant": "Silver · 128 GB · USB 3.0",
+      "category": "Flash drive",
+      "aliases": [
+        "sandisk",
+        "ultra-flair",
+        "128"
+      ]
+    },
+    {
+      "id": "powerbank",
+      "title": "Mi Power Bank 3i",
+      "variant": "Midnight black · 10,000 mAh",
+      "category": "Power bank",
+      "aliases": [
+        "mi",
+        "3i",
+        "10000"
+      ]
+    },
+    {
+      "id": "studio-crew-navy-m",
+      "title": "Studio Crew Tee",
+      "variant": "Navy · M · Cotton crew neck",
+      "category": "Clothing",
+      "aliases": [
+        "t-shirt",
+        "tshirt",
+        "tee",
+        "shirt",
+        "navy",
+        "crew"
+      ],
+      "preview": {
+        "kind": "wear",
+        "asset": "fitting-assets/navy-tee.png",
+        "placement": {
+          "x": 0.5,
+          "y": 0.535,
+          "width": 0.544,
+          "angle": 0
+        }
+      }
+    },
+    {
+      "id": "cove-chair-ochre",
+      "title": "Cove Accent Chair",
+      "variant": "Ochre · Upholstered armchair",
+      "category": "Furniture",
+      "aliases": [
+        "chair",
+        "armchair",
+        "ochre",
+        "furniture"
+      ],
+      "preview": {
+        "kind": "room",
+        "asset": "fitting-assets/ochre-chair.png",
+        "placement": {
+          "x": 0.5,
+          "y": 0.636,
+          "width": 0.502,
+          "angle": 0
+        }
+      }
+    }
+  ],
+  "merchants": {
+    "amazon": {
+      "name": "Amazon",
+      "shippingPaise": 4900,
+      "freeFromPaise": 99900,
+      "discountFromPaise": 0,
+      "discountPaise": 0,
+      "pins": [
+        "*"
+      ]
+    },
+    "flipkart": {
+      "name": "Flipkart",
+      "shippingPaise": 5900,
+      "freeFromPaise": 99900,
+      "discountFromPaise": 0,
+      "discountPaise": 0,
+      "pins": [
+        "*"
+      ]
+    },
+    "croma": {
+      "name": "Croma",
+      "shippingPaise": 0,
+      "freeFromPaise": 0,
+      "discountFromPaise": 0,
+      "discountPaise": 0,
+      "pins": [
+        "*"
+      ]
+    },
+    "reliance": {
+      "name": "Reliance Digital",
+      "shippingPaise": 0,
+      "freeFromPaise": 0,
+      "discountFromPaise": 0,
+      "discountPaise": 0,
+      "pins": [
+        "*"
+      ]
+    },
+    "vijay": {
+      "name": "Vijay Sales",
+      "shippingPaise": 0,
+      "freeFromPaise": 0,
+      "discountFromPaise": 750000,
+      "discountPaise": 10000,
+      "pins": [
+        "*"
+      ]
+    }
+  },
+  "offers": [
+    {
+      "productId": "sony-black",
+      "merchantId": "amazon",
+      "pricePaise": 379900,
+      "stock": 6,
+      "url": "https://www.amazon.in/s?k=Sony%20WH-CH520%20Black%20%C2%B7%20Wireless%20headphones",
+      "linkType": "search"
+    },
+    {
+      "productId": "sony-black",
+      "merchantId": "flipkart",
+      "pricePaise": 369900,
+      "stock": 6,
+      "url": "https://www.flipkart.com/search?q=Sony%20WH-CH520%20Black%20%C2%B7%20Wireless%20headphones",
+      "linkType": "search"
+    },
+    {
+      "productId": "sony-black",
+      "merchantId": "croma",
+      "pricePaise": 389900,
+      "stock": 6,
+      "url": "https://www.croma.com/searchB?q=Sony%20WH-CH520%20Black%20%C2%B7%20Wireless%20headphones",
+      "linkType": "search"
+    },
+    {
+      "productId": "sony-black",
+      "merchantId": "reliance",
+      "pricePaise": 399900,
+      "stock": 6,
+      "url": "https://www.reliancedigital.in/search?q=Sony%20WH-CH520%20Black%20%C2%B7%20Wireless%20headphones",
+      "linkType": "search"
+    },
+    {
+      "productId": "sony-black",
+      "merchantId": "vijay",
+      "pricePaise": 409900,
+      "stock": 6,
+      "url": "https://www.vijaysales.com/search/Sony%20WH-CH520%20Black%20%C2%B7%20Wireless%20headphones",
+      "linkType": "search"
+    },
+    {
+      "productId": "logitech-m185",
+      "merchantId": "amazon",
+      "pricePaise": 59900,
+      "stock": 6,
+      "url": "https://www.amazon.in/s?k=Logitech%20M185%20Grey%20/%20black%20%C2%B7%20Wireless%20mouse",
+      "linkType": "search"
+    },
+    {
+      "productId": "logitech-m185",
+      "merchantId": "flipkart",
+      "pricePaise": 72900,
+      "stock": 6,
+      "url": "https://www.flipkart.com/search?q=Logitech%20M185%20Grey%20/%20black%20%C2%B7%20Wireless%20mouse",
+      "linkType": "search"
+    },
+    {
+      "productId": "logitech-m185",
+      "merchantId": "croma",
+      "pricePaise": 69900,
+      "stock": 6,
+      "url": "https://www.croma.com/searchB?q=Logitech%20M185%20Grey%20/%20black%20%C2%B7%20Wireless%20mouse",
+      "linkType": "search"
+    },
+    {
+      "productId": "logitech-m185",
+      "merchantId": "reliance",
+      "pricePaise": 74900,
+      "stock": 6,
+      "url": "https://www.reliancedigital.in/search?q=Logitech%20M185%20Grey%20/%20black%20%C2%B7%20Wireless%20mouse",
+      "linkType": "search"
+    },
+    {
+      "productId": "logitech-m185",
+      "merchantId": "vijay",
+      "pricePaise": 79900,
+      "stock": 6,
+      "url": "https://www.vijaysales.com/search/Logitech%20M185%20Grey%20/%20black%20%C2%B7%20Wireless%20mouse",
+      "linkType": "search"
+    },
+    {
+      "productId": "usb-c-cable",
+      "merchantId": "amazon",
+      "pricePaise": 29900,
+      "stock": 6,
+      "url": "https://www.amazon.in/s?k=Braided%20USB-C%20cable%20Black%20%C2%B7%201%20metre%20%C2%B7%2060%20W%20%C2%B7%20CS-C60",
+      "linkType": "search"
+    },
+    {
+      "productId": "usb-c-cable",
+      "merchantId": "flipkart",
+      "pricePaise": 34900,
+      "stock": 6,
+      "url": "https://www.flipkart.com/search?q=Braided%20USB-C%20cable%20Black%20%C2%B7%201%20metre%20%C2%B7%2060%20W%20%C2%B7%20CS-C60",
+      "linkType": "search"
+    },
+    {
+      "productId": "usb-c-cable",
+      "merchantId": "croma",
+      "pricePaise": 33900,
+      "stock": 6,
+      "url": "https://www.croma.com/searchB?q=Braided%20USB-C%20cable%20Black%20%C2%B7%201%20metre%20%C2%B7%2060%20W%20%C2%B7%20CS-C60",
+      "linkType": "search"
+    },
+    {
+      "productId": "usb-c-cable",
+      "merchantId": "reliance",
+      "pricePaise": 36900,
+      "stock": 6,
+      "url": "https://www.reliancedigital.in/search?q=Braided%20USB-C%20cable%20Black%20%C2%B7%201%20metre%20%C2%B7%2060%20W%20%C2%B7%20CS-C60",
+      "linkType": "search"
+    },
+    {
+      "productId": "usb-c-cable",
+      "merchantId": "vijay",
+      "pricePaise": 38900,
+      "stock": 6,
+      "url": "https://www.vijaysales.com/search/Braided%20USB-C%20cable%20Black%20%C2%B7%201%20metre%20%C2%B7%2060%20W%20%C2%B7%20CS-C60",
+      "linkType": "search"
+    },
+    {
+      "productId": "sony-blue",
+      "merchantId": "amazon",
+      "pricePaise": 359900,
+      "stock": 6,
+      "url": "https://www.amazon.in/s?k=Sony%20WH-CH520%20Blue%20%C2%B7%20Wireless%20headphones",
+      "linkType": "search"
+    },
+    {
+      "productId": "sony-blue",
+      "merchantId": "flipkart",
+      "pricePaise": 349900,
+      "stock": 6,
+      "url": "https://www.flipkart.com/search?q=Sony%20WH-CH520%20Blue%20%C2%B7%20Wireless%20headphones",
+      "linkType": "search"
+    },
+    {
+      "productId": "sony-blue",
+      "merchantId": "croma",
+      "pricePaise": 369900,
+      "stock": 6,
+      "url": "https://www.croma.com/searchB?q=Sony%20WH-CH520%20Blue%20%C2%B7%20Wireless%20headphones",
+      "linkType": "search"
+    },
+    {
+      "productId": "sandisk-128",
+      "merchantId": "amazon",
+      "pricePaise": 88900,
+      "stock": 6,
+      "url": "https://www.amazon.in/s?k=SanDisk%20Ultra%20Flair%20Silver%20%C2%B7%20128%20GB%20%C2%B7%20USB%203.0",
+      "linkType": "search"
+    },
+    {
+      "productId": "sandisk-128",
+      "merchantId": "flipkart",
+      "pricePaise": 85900,
+      "stock": 6,
+      "url": "https://www.flipkart.com/search?q=SanDisk%20Ultra%20Flair%20Silver%20%C2%B7%20128%20GB%20%C2%B7%20USB%203.0",
+      "linkType": "search"
+    },
+    {
+      "productId": "sandisk-128",
+      "merchantId": "croma",
+      "pricePaise": 88900,
+      "stock": 6,
+      "url": "https://www.croma.com/searchB?q=SanDisk%20Ultra%20Flair%20Silver%20%C2%B7%20128%20GB%20%C2%B7%20USB%203.0",
+      "linkType": "search"
+    },
+    {
+      "productId": "sandisk-128",
+      "merchantId": "reliance",
+      "pricePaise": 94900,
+      "stock": 6,
+      "url": "https://www.reliancedigital.in/search?q=SanDisk%20Ultra%20Flair%20Silver%20%C2%B7%20128%20GB%20%C2%B7%20USB%203.0",
+      "linkType": "search"
+    },
+    {
+      "productId": "powerbank",
+      "merchantId": "amazon",
+      "pricePaise": 124900,
+      "stock": 6,
+      "url": "https://www.amazon.in/s?k=Mi%20Power%20Bank%203i%20Midnight%20black%20%C2%B7%2010%2C000%20mAh",
+      "linkType": "search"
+    },
+    {
+      "productId": "powerbank",
+      "merchantId": "flipkart",
+      "pricePaise": 119900,
+      "stock": 6,
+      "url": "https://www.flipkart.com/search?q=Mi%20Power%20Bank%203i%20Midnight%20black%20%C2%B7%2010%2C000%20mAh",
+      "linkType": "search"
+    },
+    {
+      "productId": "powerbank",
+      "merchantId": "croma",
+      "pricePaise": 129900,
+      "stock": 6,
+      "url": "https://www.croma.com/searchB?q=Mi%20Power%20Bank%203i%20Midnight%20black%20%C2%B7%2010%2C000%20mAh",
+      "linkType": "search"
+    },
+    {
+      "productId": "powerbank",
+      "merchantId": "reliance",
+      "pricePaise": 132900,
+      "stock": 6,
+      "url": "https://www.reliancedigital.in/search?q=Mi%20Power%20Bank%203i%20Midnight%20black%20%C2%B7%2010%2C000%20mAh",
+      "linkType": "search"
+    },
+    {
+      "productId": "studio-crew-navy-m",
+      "merchantId": "amazon",
+      "pricePaise": 59900,
+      "stock": 5,
+      "url": "https://www.amazon.in/s?k=Studio%20Crew%20Tee%20Navy%20%C2%B7%20M%20%C2%B7%20Cotton%20crew%20neck",
+      "linkType": "search"
+    },
+    {
+      "productId": "studio-crew-navy-m",
+      "merchantId": "flipkart",
+      "pricePaise": 55900,
+      "stock": 5,
+      "url": "https://www.flipkart.com/search?q=Studio%20Crew%20Tee%20Navy%20%C2%B7%20M%20%C2%B7%20Cotton%20crew%20neck",
+      "linkType": "search"
+    },
+    {
+      "productId": "cove-chair-ochre",
+      "merchantId": "amazon",
+      "pricePaise": 849900,
+      "stock": 5,
+      "url": "https://www.amazon.in/s?k=Cove%20Accent%20Chair%20Ochre%20%C2%B7%20Upholstered%20armchair",
+      "linkType": "search"
+    },
+    {
+      "productId": "cove-chair-ochre",
+      "merchantId": "flipkart",
+      "pricePaise": 879900,
+      "stock": 5,
+      "url": "https://www.flipkart.com/search?q=Cove%20Accent%20Chair%20Ochre%20%C2%B7%20Upholstered%20armchair",
+      "linkType": "search"
+    }
+  ],
+  "pins": {
+    "560001": {
+      "lat": 12.976,
+      "lng": 77.6,
+      "label": "Central Bengaluru"
+    },
+    "560038": {
+      "lat": 12.978,
+      "lng": 77.641,
+      "label": "Indiranagar, Bengaluru"
+    },
+    "110001": {
+      "lat": 28.631,
+      "lng": 77.217,
+      "label": "Central New Delhi"
+    },
+    "400001": {
+      "lat": 18.938,
+      "lng": 72.837,
+      "label": "Fort, Mumbai"
+    },
+    "560034": {
+      "lat": 12.925,
+      "lng": 77.621,
+      "label": "Koramangala, Bengaluru"
+    }
+  },
+  "localOffers": [
+    {
+      "id": "demo-museum",
+      "productId": "sony-black",
+      "shop": "Museum Road Audio",
+      "pricePaise": 355000,
+      "lat": 12.969,
+      "lng": 77.608,
+      "address": "Museum Road, Bengaluru · illustrative shop",
+      "phone": "Demo contact",
+      "whatsapp": false,
+      "expires": "2099-12-31",
+      "fixture": true
+    },
+    {
+      "id": "demo-delhi",
+      "productId": "sony-black",
+      "shop": "Central Audio",
+      "pricePaise": 365000,
+      "lat": 28.636,
+      "lng": 77.218,
+      "address": "Connaught Place, New Delhi · illustrative shop",
+      "phone": "Demo contact",
+      "whatsapp": false,
+      "expires": "2099-12-31",
+      "fixture": true
+    }
+  ]
+}

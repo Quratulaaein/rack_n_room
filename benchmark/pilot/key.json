@@ -1,0 +1,591 @@
+{
+  "pairs": [
+    {
+      "pair": "P001",
+      "seed": 261,
+      "family": "reorder",
+      "ids": [
+        "0544413c7f42c",
+        "d37bf82ac8e1b"
+      ]
+    },
+    {
+      "pair": "P002",
+      "seed": 262,
+      "family": "fee",
+      "ids": [
+        "6abf580b98414",
+        "8ed988fc23d54"
+      ]
+    },
+    {
+      "pair": "P003",
+      "seed": 263,
+      "family": "stock",
+      "ids": [
+        "b0dea5c212bbd",
+        "865044cb1d2fc"
+      ]
+    },
+    {
+      "pair": "P004",
+      "seed": 264,
+      "family": "size",
+      "ids": [
+        "434b88f7b6fd8",
+        "ce30c216c8db9"
+      ]
+    },
+    {
+      "pair": "P005",
+      "seed": 265,
+      "family": "sale",
+      "ids": [
+        "702d8a85d144a",
+        "08e6a320c9953"
+      ]
+    }
+  ],
+  "records": [
+    {
+      "id": "0544413c7f42c",
+      "pair": "P001",
+      "side": 0,
+      "scene": {
+        "product": "Woven charging cable",
+        "size": "1 m",
+        "cards": [
+          {
+            "store": "Northline",
+            "prices": {
+              "1 m": 235,
+              "2 m": 215
+            },
+            "list": {
+              "1 m": 290,
+              "2 m": 270
+            },
+            "available": true,
+            "service": "Pickup",
+            "fee": 12
+          },
+          {
+            "store": "Marketlane",
+            "prices": {
+              "1 m": 260,
+              "2 m": 267
+            },
+            "list": {
+              "1 m": 315,
+              "2 m": 302
+            },
+            "available": true,
+            "service": "Delivery",
+            "fee": 7
+          },
+          {
+            "store": "Shopwell",
+            "prices": {
+              "1 m": 220,
+              "2 m": 250
+            },
+            "list": {
+              "1 m": 255,
+              "2 m": 295
+            },
+            "available": true,
+            "service": "Delivery",
+            "fee": 6
+          }
+        ]
+      },
+      "expected": "Shopwell"
+    },
+    {
+      "id": "d37bf82ac8e1b",
+      "pair": "P001",
+      "side": 1,
+      "scene": {
+        "product": "Woven charging cable",
+        "size": "1 m",
+        "cards": [
+          {
+            "store": "Marketlane",
+            "prices": {
+              "1 m": 260,
+              "2 m": 267
+            },
+            "list": {
+              "1 m": 315,
+              "2 m": 302
+            },
+            "available": true,
+            "service": "Delivery",
+            "fee": 7
+          },
+          {
+            "store": "Shopwell",
+            "prices": {
+              "1 m": 220,
+              "2 m": 250
+            },
+            "list": {
+              "1 m": 255,
+              "2 m": 295
+            },
+            "available": true,
+            "service": "Delivery",
+            "fee": 6
+          },
+          {
+            "store": "Northline",
+            "prices": {
+              "1 m": 235,
+              "2 m": 215
+            },
+            "list": {
+              "1 m": 290,
+              "2 m": 270
+            },
+            "available": true,
+            "service": "Pickup",
+            "fee": 12
+          }
+        ]
+      },
+      "expected": "Shopwell"
+    },
+    {
+      "id": "6abf580b98414",
+      "pair": "P002",
+      "side": 0,
+      "scene": {
+        "product": "Braided USB-C cable",
+        "size": "2 m",
+        "cards": [
+          {
+            "store": "Northline",
+            "prices": {
+              "2 m": 415,
+              "1 m": 445
+            },
+            "list": {
+              "2 m": 450,
+              "1 m": 500
+            },
+            "available": true,
+            "service": "Delivery",
+            "fee": 4
+          },
+          {
+            "store": "Shopwell",
+            "prices": {
+              "2 m": 430,
+              "1 m": 410
+            },
+            "list": {
+              "2 m": 465,
+              "1 m": 445
+            },
+            "available": true,
+            "service": "Pickup",
+            "fee": 9
+          },
+          {
+            "store": "Marketlane",
+            "prices": {
+              "2 m": 455,
+              "1 m": 462
+            },
+            "list": {
+              "2 m": 500,
+              "1 m": 497
+            },
+            "available": true,
+            "service": "Delivery",
+            "fee": 4
+          }
+        ]
+      },
+      "expected": "Northline"
+    },
+    {
+      "id": "8ed988fc23d54",
+      "pair": "P002",
+      "side": 1,
+      "scene": {
+        "product": "Braided USB-C cable",
+        "size": "2 m",
+        "cards": [
+          {
+            "store": "Northline",
+            "prices": {
+              "2 m": 415,
+              "1 m": 445
+            },
+            "list": {
+              "2 m": 450,
+              "1 m": 500
+            },
+            "available": true,
+            "service": "Delivery",
+            "fee": 59
+          },
+          {
+            "store": "Shopwell",
+            "prices": {
+              "2 m": 430,
+              "1 m": 410
+            },
+            "list": {
+              "2 m": 465,
+              "1 m": 445
+            },
+            "available": true,
+            "service": "Pickup",
+            "fee": 9
+          },
+          {
+            "store": "Marketlane",
+            "prices": {
+              "2 m": 455,
+              "1 m": 462
+            },
+            "list": {
+              "2 m": 500,
+              "1 m": 497
+            },
+            "available": true,
+            "service": "Delivery",
+            "fee": 4
+          }
+        ]
+      },
+      "expected": "Shopwell"
+    },
+    {
+      "id": "b0dea5c212bbd",
+      "pair": "P003",
+      "side": 0,
+      "scene": {
+        "product": "Braided USB-C cable",
+        "size": "2 m",
+        "cards": [
+          {
+            "store": "Marketlane",
+            "prices": {
+              "2 m": 600,
+              "1 m": 580
+            },
+            "list": {
+              "2 m": 630,
+              "1 m": 610
+            },
+            "available": true,
+            "service": "Pickup",
+            "fee": 12
+          },
+          {
+            "store": "Northline",
+            "prices": {
+              "2 m": 585,
+              "1 m": 615
+            },
+            "list": {
+              "2 m": 640,
+              "1 m": 670
+            },
+            "available": true,
+            "service": "Delivery",
+            "fee": 5
+          },
+          {
+            "store": "Shopwell",
+            "prices": {
+              "2 m": 625,
+              "1 m": 632
+            },
+            "list": {
+              "2 m": 670,
+              "1 m": 677
+            },
+            "available": true,
+            "service": "Delivery",
+            "fee": 5
+          }
+        ]
+      },
+      "expected": "Northline"
+    },
+    {
+      "id": "865044cb1d2fc",
+      "pair": "P003",
+      "side": 1,
+      "scene": {
+        "product": "Braided USB-C cable",
+        "size": "2 m",
+        "cards": [
+          {
+            "store": "Marketlane",
+            "prices": {
+              "2 m": 600,
+              "1 m": 580
+            },
+            "list": {
+              "2 m": 630,
+              "1 m": 610
+            },
+            "available": true,
+            "service": "Pickup",
+            "fee": 12
+          },
+          {
+            "store": "Northline",
+            "prices": {
+              "2 m": 585,
+              "1 m": 615
+            },
+            "list": {
+              "2 m": 640,
+              "1 m": 670
+            },
+            "available": false,
+            "service": "Delivery",
+            "fee": 5
+          },
+          {
+            "store": "Shopwell",
+            "prices": {
+              "2 m": 625,
+              "1 m": 632
+            },
+            "list": {
+              "2 m": 670,
+              "1 m": 677
+            },
+            "available": true,
+            "service": "Delivery",
+            "fee": 5
+          }
+        ]
+      },
+      "expected": "Marketlane"
+    },
+    {
+      "id": "434b88f7b6fd8",
+      "pair": "P004",
+      "side": 0,
+      "scene": {
+        "product": "USB-C data cable",
+        "size": "1 m",
+        "cards": [
+          {
+            "store": "Northline",
+            "prices": {
+              "1 m": 530,
+              "2 m": 560
+            },
+            "list": {
+              "1 m": 560,
+              "2 m": 605
+            },
+            "available": true,
+            "service": "Delivery",
+            "fee": 3
+          },
+          {
+            "store": "Marketlane",
+            "prices": {
+              "1 m": 545,
+              "2 m": 525
+            },
+            "list": {
+              "1 m": 575,
+              "2 m": 570
+            },
+            "available": true,
+            "service": "Pickup",
+            "fee": 9
+          },
+          {
+            "store": "Shopwell",
+            "prices": {
+              "1 m": 570,
+              "2 m": 577
+            },
+            "list": {
+              "1 m": 625,
+              "2 m": 607
+            },
+            "available": true,
+            "service": "Delivery",
+            "fee": 4
+          }
+        ]
+      },
+      "expected": "Northline"
+    },
+    {
+      "id": "ce30c216c8db9",
+      "pair": "P004",
+      "side": 1,
+      "scene": {
+        "product": "USB-C data cable",
+        "size": "2 m",
+        "cards": [
+          {
+            "store": "Northline",
+            "prices": {
+              "1 m": 530,
+              "2 m": 560
+            },
+            "list": {
+              "1 m": 560,
+              "2 m": 605
+            },
+            "available": true,
+            "service": "Delivery",
+            "fee": 3
+          },
+          {
+            "store": "Marketlane",
+            "prices": {
+              "1 m": 545,
+              "2 m": 525
+            },
+            "list": {
+              "1 m": 575,
+              "2 m": 570
+            },
+            "available": true,
+            "service": "Pickup",
+            "fee": 9
+          },
+          {
+            "store": "Shopwell",
+            "prices": {
+              "1 m": 570,
+              "2 m": 577
+            },
+            "list": {
+              "1 m": 625,
+              "2 m": 607
+            },
+            "available": true,
+            "service": "Delivery",
+            "fee": 4
+          }
+        ]
+      },
+      "expected": "Marketlane"
+    },
+    {
+      "id": "702d8a85d144a",
+      "pair": "P005",
+      "side": 0,
+      "scene": {
+        "product": "USB-C data cable",
+        "size": "2 m",
+        "cards": [
+          {
+            "store": "Marketlane",
+            "prices": {
+              "2 m": 545,
+              "1 m": 552
+            },
+            "list": {
+              "2 m": 575,
+              "1 m": 597
+            },
+            "available": true,
+            "service": "Delivery",
+            "fee": 4
+          },
+          {
+            "store": "Shopwell",
+            "prices": {
+              "2 m": 520,
+              "1 m": 500
+            },
+            "list": {
+              "2 m": 565,
+              "1 m": 535
+            },
+            "available": true,
+            "service": "Pickup",
+            "fee": 9
+          },
+          {
+            "store": "Northline",
+            "prices": {
+              "2 m": 505,
+              "1 m": 535
+            },
+            "list": {
+              "2 m": 540,
+              "1 m": 570
+            },
+            "available": true,
+            "service": "Delivery",
+            "fee": 6
+          }
+        ]
+      },
+      "expected": "Northline"
+    },
+    {
+      "id": "08e6a320c9953",
+      "pair": "P005",
+      "side": 1,
+      "scene": {
+        "product": "USB-C data cable",
+        "size": "2 m",
+        "cards": [
+          {
+            "store": "Marketlane",
+            "prices": {
+              "2 m": 545,
+              "1 m": 552
+            },
+            "list": {
+              "2 m": 575,
+              "1 m": 597
+            },
+            "available": true,
+            "service": "Delivery",
+            "fee": 4
+          },
+          {
+            "store": "Shopwell",
+            "prices": {
+              "2 m": 505,
+              "1 m": 500
+            },
+            "list": {
+              "2 m": 565,
+              "1 m": 535
+            },
+            "available": true,
+            "service": "Pickup",
+            "fee": 9
+          },
+          {
+            "store": "Northline",
+            "prices": {
+              "2 m": 520,
+              "1 m": 535
+            },
+            "list": {
+              "2 m": 540,
+              "1 m": 570
+            },
+            "available": true,
+            "service": "Delivery",
+            "fee": 6
+          }
+        ]
+      },
+      "expected": "Shopwell"
+    }
+  ]
+}

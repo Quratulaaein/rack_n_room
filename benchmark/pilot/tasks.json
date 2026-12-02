@@ -1,0 +1,62 @@
+[
+  {
+    "id": "0544413c7f42c",
+    "image": "images/0544413c7f42c.png",
+    "sha256": "59da8703884fbcb4b98f70aec1527ba358781ce51ce5cae8b1d38fda78260423",
+    "question": "Buy the selected size shown at the top. Among in-stock offers, which store has the lowest total after its delivery or pickup fee? Use the current price for that size. Reply with the store name only."
+  },
+  {
+    "id": "08e6a320c9953",
+    "image": "images/08e6a320c9953.png",
+    "sha256": "3ade43947694d6dfbba6ab71d02b2d75330cd33f3d23c45d432a6bb745a84f5c",
+    "question": "Buy the selected size shown at the top. Among in-stock offers, which store has the lowest total after its delivery or pickup fee? Use the current price for that size. Reply with the store name only."
+  },
+  {
+    "id": "434b88f7b6fd8",
+    "image": "images/434b88f7b6fd8.png",
+    "sha256": "1d6e07f02a687e16537f3d0204639ac101bbd7addd80eb4891aa594648b0b4b1",
+    "question": "Buy the selected size shown at the top. Among in-stock offers, which store has the lowest total after its delivery or pickup fee? Use the current price for that size. Reply with the store name only."
+  },
+  {
+    "id": "6abf580b98414",
+    "image": "images/6abf580b98414.png",
+    "sha256": "618ffeda2db04457c374d7a9aef349667054ae2d8d03dbd3879c5ea4e2fc0a74",
+    "question": "Buy the selected size shown at the top. Among in-stock offers, which store has the lowest total after its delivery or pickup fee? Use the current price for that size. Reply with the store name only."
+  },
+  {
+    "id": "702d8a85d144a",
+    "image": "images/702d8a85d144a.png",
+    "sha256": "e1ade8edce0040870832bd70ca0c2b0e114a27cfc4a03bbd82be46893ca95b49",
+    "question": "Buy the selected size shown at the top. Among in-stock offers, which store has the lowest total after its delivery or pickup fee? Use the current price for that size. Reply with the store name only."
+  },
+  {
+    "id": "865044cb1d2fc",
+    "image": "images/865044cb1d2fc.png",
+    "sha256": "286cb2307396fbb8bb0443d02f9dc263bcf9f97ac27c2e0acca8902e261a624a",
+    "question": "Buy the selected size shown at the top. Among in-stock offers, which store has the lowest total after its delivery or pickup fee? Use the current price for that size. Reply with the store name only."
+  },
+  {
+    "id": "8ed988fc23d54",
+    "image": "images/8ed988fc23d54.png",
+    "sha256": "af0a93da8fa481b389a8df903b4d1e0fa3f827f131b3a049de87f840445f083e",
+    "question": "Buy the selected size shown at the top. Among in-stock offers, which store has the lowest total after its delivery or pickup fee? Use the current price for that size. Reply with the store name only."
+  },
+  {
+    "id": "b0dea5c212bbd",
+    "image": "images/b0dea5c212bbd.png",
+    "sha256": "14fd12dfc022be236374b6d77d1dcf21f8f265ccb40385a4b2db3d8cd884c54f",
+    "question": "Buy the selected size shown at the top. Among in-stock offers, which store has the lowest total after its delivery or pickup fee? Use the current price for that size. Reply with the store name only."
+  },
+  {
+    "id": "ce30c216c8db9",
+    "image": "images/ce30c216c8db9.png",
+    "sha256": "64554704df634b6524b737801e60f47981dbee20599d30dcdee06e0a4701ef4f",
+    "question": "Buy the selected size shown at the top. Among in-stock offers, which store has the lowest total after its delivery or pickup fee? Use the current price for that size. Reply with the store name only."
+  },
+  {
+    "id": "d37bf82ac8e1b",
+    "image": "images/d37bf82ac8e1b.png",
+    "sha256": "84eaedec54b9f11b7f0a25a641005e17177426574d141fe50c83165bcf835491",
+    "question": "Buy the selected size shown at the top. Among in-stock offers, which store has the lowest total after its delivery or pickup fee? Use the current price for that size. Reply with the store name only."
+  }
+]

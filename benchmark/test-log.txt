@@ -1,0 +1,10 @@
+test_generator_relations_across_seeds (test_benchmark.CartScoutChecks.test_generator_relations_across_seeds) ... ok
+test_new_seed_with_real_ocr (test_benchmark.CartScoutChecks.test_new_seed_with_real_ocr) ... ok
+test_pixel_reader_catches_changed_fee (test_benchmark.CartScoutChecks.test_pixel_reader_catches_changed_fee) ... ok
+test_published_scores_reproduce (test_benchmark.CartScoutChecks.test_published_scores_reproduce) ... ok
+test_scoring_rejects_duplicate_or_missing_and_penalizes_bad_pair (test_benchmark.CartScoutChecks.test_scoring_rejects_duplicate_or_missing_and_penalizes_bad_pair) ... ok
+
+----------------------------------------------------------------------
+Ran 5 tests in 0.737s
+
+OK

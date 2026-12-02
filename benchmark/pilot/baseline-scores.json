@@ -1,0 +1,154 @@
+{
+  "method": {
+    "label": "Shelf price only",
+    "protocol": "Cheapest in-stock current shelf price for the selected size, with no delivery or pickup fees."
+  },
+  "imagesCorrect": 9,
+  "imagesTotal": 10,
+  "pairsCorrect": 4,
+  "pairsTotal": 5,
+  "family": {
+    "reorder": {
+      "pairsCorrect": 1,
+      "pairsTotal": 1,
+      "imagesCorrect": 2,
+      "imagesTotal": 2
+    },
+    "fee": {
+      "pairsCorrect": 0,
+      "pairsTotal": 1,
+      "imagesCorrect": 1,
+      "imagesTotal": 2
+    },
+    "stock": {
+      "pairsCorrect": 1,
+      "pairsTotal": 1,
+      "imagesCorrect": 2,
+      "imagesTotal": 2
+    },
+    "size": {
+      "pairsCorrect": 1,
+      "pairsTotal": 1,
+      "imagesCorrect": 2,
+      "imagesTotal": 2
+    },
+    "sale": {
+      "pairsCorrect": 1,
+      "pairsTotal": 1,
+      "imagesCorrect": 2,
+      "imagesTotal": 2
+    }
+  },
+  "pairs": [
+    {
+      "pair": "P001",
+      "seed": 261,
+      "family": "reorder",
+      "ids": [
+        "0544413c7f42c",
+        "d37bf82ac8e1b"
+      ],
+      "answer": [
+        "Shopwell",
+        "Shopwell"
+      ],
+      "expected": [
+        "Shopwell",
+        "Shopwell"
+      ],
+      "correct": [
+        true,
+        true
+      ],
+      "pass": true
+    },
+    {
+      "pair": "P002",
+      "seed": 262,
+      "family": "fee",
+      "ids": [
+        "6abf580b98414",
+        "8ed988fc23d54"
+      ],
+      "answer": [
+        "Northline",
+        "Northline"
+      ],
+      "expected": [
+        "Northline",
+        "Shopwell"
+      ],
+      "correct": [
+        true,
+        false
+      ],
+      "pass": false
+    },
+    {
+      "pair": "P003",
+      "seed": 263,
+      "family": "stock",
+      "ids": [
+        "b0dea5c212bbd",
+        "865044cb1d2fc"
+      ],
+      "answer": [
+        "Northline",
+        "Marketlane"
+      ],
+      "expected": [
+        "Northline",
+        "Marketlane"
+      ],
+      "correct": [
+        true,
+        true
+      ],
+      "pass": true
+    },
+    {
+      "pair": "P004",
+      "seed": 264,
+      "family": "size",
+      "ids": [
+        "434b88f7b6fd8",
+        "ce30c216c8db9"
+      ],
+      "answer": [
+        "Northline",
+        "Marketlane"
+      ],
+      "expected": [
+        "Northline",
+        "Marketlane"
+      ],
+      "correct": [
+        true,
+        true
+      ],
+      "pass": true
+    },
+    {
+      "pair": "P005",
+      "seed": 265,
+      "family": "sale",
+      "ids": [
+        "702d8a85d144a",
+        "08e6a320c9953"
+      ],
+      "answer": [
+        "Northline",
+        "Shopwell"
+      ],
+      "expected": [
+        "Northline",
+        "Shopwell"
+      ],
+      "correct": [
+        true,
+        true
+      ],
+      "pass": true
+    }
+  ]
+}

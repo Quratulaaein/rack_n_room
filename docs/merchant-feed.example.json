@@ -1,0 +1,15 @@
+{
+  "currency": "INR",
+  "checkedAt": "2025-01-01T08:00:00Z",
+  "validUntil": "2025-01-02T08:00:00Z",
+  "products": [{"id":"cable-60w-black-1m","title":"Example USB-C 60 W","variant":"Black, 1 metre, model X60","category":"Cable","aliases":["x60","black"],"links":["https://shop-a.example/products/x60-black"]}],
+  "merchants": {
+    "shop-a":{"name":"Example Shop A","shippingPaise":4900,"freeFromPaise":99900,"discountFromPaise":0,"discountPaise":0,"pins":["560001"]},
+    "shop-b":{"name":"Example Shop B","shippingPaise":0,"freeFromPaise":null,"discountFromPaise":0,"discountPaise":0,"pins":["560001"]}
+  },
+  "offers":[
+    {"productId":"cable-60w-black-1m","merchantId":"shop-a","pricePaise":34950,"stock":4,"url":"https://shop-a.example/products/x60-black"},
+    {"productId":"cable-60w-black-1m","merchantId":"shop-b","pricePaise":36900,"stock":2,"url":"https://shop-b.example/items/x60-black"}
+  ],
+  "pins":{"560001":{"lat":12.976,"lng":77.6,"label":"Central Bengaluru"}}
+}

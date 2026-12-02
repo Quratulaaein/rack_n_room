@@ -1,0 +1,456 @@
+{
+  "images": 10,
+  "passed": 10,
+  "records": [
+    {
+      "id": "0544413c7f42c",
+      "sha256": "59da8703884fbcb4b98f70aec1527ba358781ce51ce5cae8b1d38fda78260423",
+      "matchesRecord": true,
+      "readback": {
+        "size": "1 m",
+        "offers": [
+          {
+            "store": "Northline",
+            "available": true,
+            "service": "Pickup",
+            "prices": {
+              "1 m": 235,
+              "2 m": 215
+            },
+            "fee": 12,
+            "total": 247
+          },
+          {
+            "store": "Marketlane",
+            "available": true,
+            "service": "Delivery",
+            "prices": {
+              "1 m": 260,
+              "2 m": 267
+            },
+            "fee": 7,
+            "total": 267
+          },
+          {
+            "store": "Shopwell",
+            "available": true,
+            "service": "Delivery",
+            "prices": {
+              "1 m": 220,
+              "2 m": 250
+            },
+            "fee": 6,
+            "total": 226
+          }
+        ],
+        "answer": "Shopwell"
+      },
+      "shelfPriceOnlyBaseline": "Shopwell"
+    },
+    {
+      "id": "08e6a320c9953",
+      "sha256": "3ade43947694d6dfbba6ab71d02b2d75330cd33f3d23c45d432a6bb745a84f5c",
+      "matchesRecord": true,
+      "readback": {
+        "size": "2 m",
+        "offers": [
+          {
+            "store": "Marketlane",
+            "available": true,
+            "service": "Delivery",
+            "prices": {
+              "1 m": 552,
+              "2 m": 545
+            },
+            "fee": 4,
+            "total": 549
+          },
+          {
+            "store": "Shopwell",
+            "available": true,
+            "service": "Pickup",
+            "prices": {
+              "1 m": 500,
+              "2 m": 505
+            },
+            "fee": 9,
+            "total": 514
+          },
+          {
+            "store": "Northline",
+            "available": true,
+            "service": "Delivery",
+            "prices": {
+              "1 m": 535,
+              "2 m": 520
+            },
+            "fee": 6,
+            "total": 526
+          }
+        ],
+        "answer": "Shopwell"
+      },
+      "shelfPriceOnlyBaseline": "Shopwell"
+    },
+    {
+      "id": "434b88f7b6fd8",
+      "sha256": "1d6e07f02a687e16537f3d0204639ac101bbd7addd80eb4891aa594648b0b4b1",
+      "matchesRecord": true,
+      "readback": {
+        "size": "1 m",
+        "offers": [
+          {
+            "store": "Northline",
+            "available": true,
+            "service": "Delivery",
+            "prices": {
+              "1 m": 530,
+              "2 m": 560
+            },
+            "fee": 3,
+            "total": 533
+          },
+          {
+            "store": "Marketlane",
+            "available": true,
+            "service": "Pickup",
+            "prices": {
+              "1 m": 545,
+              "2 m": 525
+            },
+            "fee": 9,
+            "total": 554
+          },
+          {
+            "store": "Shopwell",
+            "available": true,
+            "service": "Delivery",
+            "prices": {
+              "1 m": 570,
+              "2 m": 577
+            },
+            "fee": 4,
+            "total": 574
+          }
+        ],
+        "answer": "Northline"
+      },
+      "shelfPriceOnlyBaseline": "Northline"
+    },
+    {
+      "id": "6abf580b98414",
+      "sha256": "618ffeda2db04457c374d7a9aef349667054ae2d8d03dbd3879c5ea4e2fc0a74",
+      "matchesRecord": true,
+      "readback": {
+        "size": "2 m",
+        "offers": [
+          {
+            "store": "Northline",
+            "available": true,
+            "service": "Delivery",
+            "prices": {
+              "1 m": 445,
+              "2 m": 415
+            },
+            "fee": 4,
+            "total": 419
+          },
+          {
+            "store": "Shopwell",
+            "available": true,
+            "service": "Pickup",
+            "prices": {
+              "1 m": 410,
+              "2 m": 430
+            },
+            "fee": 9,
+            "total": 439
+          },
+          {
+            "store": "Marketlane",
+            "available": true,
+            "service": "Delivery",
+            "prices": {
+              "1 m": 462,
+              "2 m": 455
+            },
+            "fee": 4,
+            "total": 459
+          }
+        ],
+        "answer": "Northline"
+      },
+      "shelfPriceOnlyBaseline": "Northline"
+    },
+    {
+      "id": "702d8a85d144a",
+      "sha256": "e1ade8edce0040870832bd70ca0c2b0e114a27cfc4a03bbd82be46893ca95b49",
+      "matchesRecord": true,
+      "readback": {
+        "size": "2 m",
+        "offers": [
+          {
+            "store": "Marketlane",
+            "available": true,
+            "service": "Delivery",
+            "prices": {
+              "1 m": 552,
+              "2 m": 545
+            },
+            "fee": 4,
+            "total": 549
+          },
+          {
+            "store": "Shopwell",
+            "available": true,
+            "service": "Pickup",
+            "prices": {
+              "1 m": 500,
+              "2 m": 520
+            },
+            "fee": 9,
+            "total": 529
+          },
+          {
+            "store": "Northline",
+            "available": true,
+            "service": "Delivery",
+            "prices": {
+              "1 m": 535,
+              "2 m": 505
+            },
+            "fee": 6,
+            "total": 511
+          }
+        ],
+        "answer": "Northline"
+      },
+      "shelfPriceOnlyBaseline": "Northline"
+    },
+    {
+      "id": "865044cb1d2fc",
+      "sha256": "286cb2307396fbb8bb0443d02f9dc263bcf9f97ac27c2e0acca8902e261a624a",
+      "matchesRecord": true,
+      "readback": {
+        "size": "2 m",
+        "offers": [
+          {
+            "store": "Marketlane",
+            "available": true,
+            "service": "Pickup",
+            "prices": {
+              "1 m": 580,
+              "2 m": 600
+            },
+            "fee": 12,
+            "total": 612
+          },
+          {
+            "store": "Northline",
+            "available": false,
+            "service": "Delivery",
+            "prices": {
+              "1 m": 615,
+              "2 m": 585
+            },
+            "fee": 5,
+            "total": 590
+          },
+          {
+            "store": "Shopwell",
+            "available": true,
+            "service": "Delivery",
+            "prices": {
+              "1 m": 632,
+              "2 m": 625
+            },
+            "fee": 5,
+            "total": 630
+          }
+        ],
+        "answer": "Marketlane"
+      },
+      "shelfPriceOnlyBaseline": "Marketlane"
+    },
+    {
+      "id": "8ed988fc23d54",
+      "sha256": "af0a93da8fa481b389a8df903b4d1e0fa3f827f131b3a049de87f840445f083e",
+      "matchesRecord": true,
+      "readback": {
+        "size": "2 m",
+        "offers": [
+          {
+            "store": "Northline",
+            "available": true,
+            "service": "Delivery",
+            "prices": {
+              "1 m": 445,
+              "2 m": 415
+            },
+            "fee": 59,
+            "total": 474
+          },
+          {
+            "store": "Shopwell",
+            "available": true,
+            "service": "Pickup",
+            "prices": {
+              "1 m": 410,
+              "2 m": 430
+            },
+            "fee": 9,
+            "total": 439
+          },
+          {
+            "store": "Marketlane",
+            "available": true,
+            "service": "Delivery",
+            "prices": {
+              "1 m": 462,
+              "2 m": 455
+            },
+            "fee": 4,
+            "total": 459
+          }
+        ],
+        "answer": "Shopwell"
+      },
+      "shelfPriceOnlyBaseline": "Northline"
+    },
+    {
+      "id": "b0dea5c212bbd",
+      "sha256": "14fd12dfc022be236374b6d77d1dcf21f8f265ccb40385a4b2db3d8cd884c54f",
+      "matchesRecord": true,
+      "readback": {
+        "size": "2 m",
+        "offers": [
+          {
+            "store": "Marketlane",
+            "available": true,
+            "service": "Pickup",
+            "prices": {
+              "1 m": 580,
+              "2 m": 600
+            },
+            "fee": 12,
+            "total": 612
+          },
+          {
+            "store": "Northline",
+            "available": true,
+            "service": "Delivery",
+            "prices": {
+              "1 m": 615,
+              "2 m": 585
+            },
+            "fee": 5,
+            "total": 590
+          },
+          {
+            "store": "Shopwell",
+            "available": true,
+            "service": "Delivery",
+            "prices": {
+              "1 m": 632,
+              "2 m": 625
+            },
+            "fee": 5,
+            "total": 630
+          }
+        ],
+        "answer": "Northline"
+      },
+      "shelfPriceOnlyBaseline": "Northline"
+    },
+    {
+      "id": "ce30c216c8db9",
+      "sha256": "64554704df634b6524b737801e60f47981dbee20599d30dcdee06e0a4701ef4f",
+      "matchesRecord": true,
+      "readback": {
+        "size": "2 m",
+        "offers": [
+          {
+            "store": "Northline",
+            "available": true,
+            "service": "Delivery",
+            "prices": {
+              "1 m": 530,
+              "2 m": 560
+            },
+            "fee": 3,
+            "total": 563
+          },
+          {
+            "store": "Marketlane",
+            "available": true,
+            "service": "Pickup",
+            "prices": {
+              "1 m": 545,
+              "2 m": 525
+            },
+            "fee": 9,
+            "total": 534
+          },
+          {
+            "store": "Shopwell",
+            "available": true,
+            "service": "Delivery",
+            "prices": {
+              "1 m": 570,
+              "2 m": 577
+            },
+            "fee": 4,
+            "total": 581
+          }
+        ],
+        "answer": "Marketlane"
+      },
+      "shelfPriceOnlyBaseline": "Marketlane"
+    },
+    {
+      "id": "d37bf82ac8e1b",
+      "sha256": "84eaedec54b9f11b7f0a25a641005e17177426574d141fe50c83165bcf835491",
+      "matchesRecord": true,
+      "readback": {
+        "size": "1 m",
+        "offers": [
+          {
+            "store": "Marketlane",
+            "available": true,
+            "service": "Delivery",
+            "prices": {
+              "1 m": 260,
+              "2 m": 267
+            },
+            "fee": 7,
+            "total": 267
+          },
+          {
+            "store": "Shopwell",
+            "available": true,
+            "service": "Delivery",
+            "prices": {
+              "1 m": 220,
+              "2 m": 250
+            },
+            "fee": 6,
+            "total": 226
+          },
+          {
+            "store": "Northline",
+            "available": true,
+            "service": "Pickup",
+            "prices": {
+              "1 m": 235,
+              "2 m": 215
+            },
+            "fee": 12,
+            "total": 247
+          }
+        ],
+        "answer": "Shopwell"
+      },
+      "shelfPriceOnlyBaseline": "Shopwell"
+    }
+  ]
+}

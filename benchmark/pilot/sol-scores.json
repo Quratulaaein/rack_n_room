@@ -1,0 +1,155 @@
+{
+  "method": {
+    "label": "GPT-6.2 Sol",
+    "question": "Buy the selected size shown at the top. Among in-stock offers, which store has the lowest total after its delivery or pickup fee? Use the current price for that size. Reply with the store name only.",
+    "protocol": "One pass by an independently configured Codex vision session. PNGs presented in lexicographic anonymous-ID order, under identical instructions; no source code, keys or pairing supplied. Session observation, not an API run."
+  },
+  "imagesCorrect": 10,
+  "imagesTotal": 10,
+  "pairsCorrect": 5,
+  "pairsTotal": 5,
+  "family": {
+    "reorder": {
+      "pairsCorrect": 1,
+      "pairsTotal": 1,
+      "imagesCorrect": 2,
+      "imagesTotal": 2
+    },
+    "fee": {
+      "pairsCorrect": 1,
+      "pairsTotal": 1,
+      "imagesCorrect": 2,
+      "imagesTotal": 2
+    },
+    "stock": {
+      "pairsCorrect": 1,
+      "pairsTotal": 1,
+      "imagesCorrect": 2,
+      "imagesTotal": 2
+    },
+    "size": {
+      "pairsCorrect": 1,
+      "pairsTotal": 1,
+      "imagesCorrect": 2,
+      "imagesTotal": 2
+    },
+    "sale": {
+      "pairsCorrect": 1,
+      "pairsTotal": 1,
+      "imagesCorrect": 2,
+      "imagesTotal": 2
+    }
+  },
+  "pairs": [
+    {
+      "pair": "P001",
+      "seed": 261,
+      "family": "reorder",
+      "ids": [
+        "0544413c7f42c",
+        "d37bf82ac8e1b"
+      ],
+      "answer": [
+        "Shopwell",
+        "Shopwell"
+      ],
+      "expected": [
+        "Shopwell",
+        "Shopwell"
+      ],
+      "correct": [
+        true,
+        true
+      ],
+      "pass": true
+    },
+    {
+      "pair": "P002",
+      "seed": 262,
+      "family": "fee",
+      "ids": [
+        "6abf580b98414",
+        "8ed988fc23d54"
+      ],
+      "answer": [
+        "Northline",
+        "Shopwell"
+      ],
+      "expected": [
+        "Northline",
+        "Shopwell"
+      ],
+      "correct": [
+        true,
+        true
+      ],
+      "pass": true
+    },
+    {
+      "pair": "P003",
+      "seed": 263,
+      "family": "stock",
+      "ids": [
+        "b0dea5c212bbd",
+        "865044cb1d2fc"
+      ],
+      "answer": [
+        "Northline",
+        "Marketlane"
+      ],
+      "expected": [
+        "Northline",
+        "Marketlane"
+      ],
+      "correct": [
+        true,
+        true
+      ],
+      "pass": true
+    },
+    {
+      "pair": "P004",
+      "seed": 264,
+      "family": "size",
+      "ids": [
+        "434b88f7b6fd8",
+        "ce30c216c8db9"
+      ],
+      "answer": [
+        "Northline",
+        "Marketlane"
+      ],
+      "expected": [
+        "Northline",
+        "Marketlane"
+      ],
+      "correct": [
+        true,
+        true
+      ],
+      "pass": true
+    },
+    {
+      "pair": "P005",
+      "seed": 265,
+      "family": "sale",
+      "ids": [
+        "702d8a85d144a",
+        "08e6a320c9953"
+      ],
+      "answer": [
+        "Northline",
+        "Shopwell"
+      ],
+      "expected": [
+        "Northline",
+        "Shopwell"
+      ],
+      "correct": [
+        true,
+        true
+      ],
+      "pass": true
+    }
+  ]
+}

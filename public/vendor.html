@@ -1,0 +1,110 @@
+<!doctype html>
+<html lang="en-IN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#172039">
+  <title>Post a local offer · Rack n Room</title>
+  <link rel="stylesheet" href="./vendor.css">
+  <script type="module" src="./vendor.mjs"></script>
+</head>
+<body>
+  <a class="skip" href="#main">Skip to offer form</a>
+  <header>
+    <div class="header-inner">
+      <a href="./index.html" class="wordmark" aria-label="Rack n Room home">Rack n Room<span aria-hidden="true">.</span></a>
+      <span class="studio">AP Studios</span>
+      <a href="./index.html" class="back-link">Back to comparison</a>
+    </div>
+  </header>
+  <main id="main">
+    <div class="intro">
+      <p class="eyebrow">Local vendors</p>
+      <h1>Post a pickup offer</h1>
+      <p>Help nearby shoppers compare your shop’s price for an exact product.</p>
+    </div>
+    <section id="notice" class="notice" aria-live="polite">Checking listing availability…</section>
+    <div class="layout">
+      <form id="offer-form" aria-label="Local pickup offer">
+        <fieldset id="offer-fields" disabled>
+          <legend>Offer details</legend>
+          <label for="product">Product and variant</label>
+          <select name="product" id="product" required>
+            <option value="">Select a product</option>
+          </select>
+          <div class="pair">
+            <div>
+              <label for="price">Pickup price (₹)</label>
+              <input id="price" type="number" inputmode="decimal" min="0.01" max="100000000" step="0.01" required placeholder="3,550">
+            </div>
+            <div>
+              <label for="expires">Offer valid through (UTC)</label>
+              <input id="expires" type="date" required>
+            </div>
+          </div>
+          <label for="source">Original ad link <span class="optional">(optional)</span></label>
+          <input id="source" type="url" inputmode="url" maxlength="2048" placeholder="https://your-shop.example/offer">
+        </fieldset>
+        <fieldset id="shop-fields" disabled>
+          <legend>Shop and pickup</legend>
+          <div class="pair">
+            <div>
+              <label for="shop">Shop name</label>
+              <input id="shop" type="text" maxlength="90" required autocomplete="organization">
+            </div>
+            <div>
+              <label for="phone">Public business phone</label>
+              <input id="phone" type="tel" maxlength="24" required placeholder="+91…" autocomplete="off">
+            </div>
+          </div>
+          <label class="checkbox" for="whatsapp">
+            <input id="whatsapp" type="checkbox">
+            <span>Customers can WhatsApp this business number.</span>
+          </label>
+          <label for="address">Pickup address</label>
+          <input id="address" type="text" maxlength="200" required autocomplete="street-address">
+          <div class="pair">
+            <div>
+              <label for="lat">Shop latitude</label>
+              <input id="lat" type="number" inputmode="decimal" min="-90" max="90" step="any" required placeholder="12.9716">
+            </div>
+            <div>
+              <label for="lng">Shop longitude</label>
+              <input id="lng" type="number" inputmode="decimal" min="-180" max="180" step="any" required placeholder="77.5946">
+            </div>
+          </div>
+          <p class="hint">Use the coordinates of the pickup entrance to show distance and directions.</p>
+          <label class="checkbox" for="authorized">
+            <input id="authorized" type="checkbox" required>
+            <span>I can advertise this shop’s offer and display its business contact details.</span>
+          </label>
+        </fieldset>
+        <div class="access" id="access" hidden>
+          <label for="token">Posting token</label>
+          <input id="token" type="password" autocomplete="off" spellcheck="false">
+          <p class="hint">Use the token issued by your Rack n Room administrator.</p>
+        </div>
+        <button id="submit" class="primary" type="submit" disabled>Save offer</button>
+        <div id="status" role="status" aria-live="polite" tabindex="-1" hidden></div>
+      </form>
+      <aside aria-label="Listing preview">
+        <div class="preview">
+          <div class="preview-head">
+            <p class="eyebrow">Listing preview</p>
+            <span>Local pickup</span>
+          </div>
+          <h2 id="preview-product">Choose a product</h2>
+          <p id="preview-shop" class="preview-shop">Your shop name</p>
+          <p id="preview-price" class="preview-price">₹ —</p>
+          <div class="preview-footer">
+            <p id="preview-address">Pickup address</p>
+            <p id="preview-contact" hidden></p>
+            <p id="preview-date" hidden></p>
+          </div>
+        </div>
+      </aside>
+    </div>
+  </main>
+  <footer><span>Rack n Room by AP Studios</span><a href="./index.html">Compare offers</a></footer>
+</body>
+</html>
